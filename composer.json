@@ -1,0 +1,26 @@
+{
+    "name": "rosgear/rg-fe-rss",
+    "description": "Module \"Publish RSS feed\" for the RosGear web application",
+    "keywords": ["rosgear", "cms", "module"],
+    "homepage": "https://rosgear.ru/component/rg-fe-rss/",
+    "type": "component",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Anton Tivonenko",
+            "email": "anton.tivonenko@gmail.com",
+            "homepage": "https://rosgear.ru/"
+        }
+    ],
+    "require": {
+        "rosgear/ge2-composer-plugin": "*"
+    },
+    "extra": {
+        "ge": {
+            "id": "rg.fe.rss",
+            "vendor": "ge"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
