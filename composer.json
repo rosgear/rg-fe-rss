@@ -18,7 +18,7 @@
     "extra": {
         "ge": {
             "id": "rg.fe.rss",
-            "vendor": "ge"
+            "vendor": "rg"
         }
     },
     "minimum-stability": "dev",
